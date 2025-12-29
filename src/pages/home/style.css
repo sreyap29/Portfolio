@@ -1,0 +1,69 @@
+/* INTRO SECTION LAYOUT */
+.intro_sec {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 700px;
+  width: 100%;
+  transition: all 0.5s ease-in;
+}
+
+/* IMAGE COLUMN */
+.intro_sec .h_bg-image {
+  flex: 1;
+  min-height: 500px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  position: relative;
+}
+
+/* CONTENT COLUMN */
+.intro_sec .text {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* INNER TEXT */
+.intro_sec .intro {
+  max-width: 450px;
+}
+
+/* TYPEWRITER & HEADINGS */
+.intro_sec .text h1,
+.intro_sec .text h2,
+.intro_sec .text p {
+  margin-bottom: 15px;
+}
+
+/* BUTTONS */
+.intro_btn-action .ac_btn {
+  margin-right: 15px;
+  margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 991.98px) {
+  .intro_sec {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .intro_sec .h_bg-image,
+  .intro_sec .text {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px 0;
+  }
+
+  /* Adjust floating blocks inside image */
+  .intro_sec .h_bg-image .block {
+    left: 50%;
+    transform: translate(-50%, 50%);
+    bottom: 0;
+  }
+}

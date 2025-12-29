@@ -1,0 +1,104 @@
+.contact-title {
+  margin-top: 8rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-title h1 {
+  font-weight: 700;
+}
+
+/* Contact section spacing */
+.sec_sp {
+  padding: 3rem 0;
+}
+
+/* Left info column */
+.contact-info h3 {
+  font-weight: 600;
+}
+
+.contact-info address a {
+  color: var(--secondary-color);
+  text-decoration: none;
+}
+
+.contact-info address a:hover {
+  text-decoration: underline;
+}
+
+/* Description text */
+.contact-info p {
+  line-height: 1.7;
+  opacity: 0.9;
+}
+.contact__form {
+  background: var(--bg-color);
+  padding: 2rem;
+  border: 1px solid var(--secondary-color);
+}
+
+.contact__form .form-control {
+  padding: 1rem;
+  font-size: 0.95rem;
+  background-color: rgb(223, 220, 220);
+  border: 1px solid var(--secondary-color);
+  color: var(--text-color);
+}
+
+.contact__form textarea.form-control {
+  margin-top: 1rem;
+  resize: none;
+  height: auto;
+  width: 460px;
+}
+
+.contact__form input.form-control {
+    margin-bottom: 2em;
+    height: 20px;
+    width: 500px;
+}
+
+.ac_btn {
+  background-color: var(--text-color);
+  color: var(--bg-color);
+  padding: 0.75rem 2.5rem;
+  border: 1px solid var(--text-color);
+  transition: all 0.3s ease;
+}
+
+.ac_btn:hover {
+  background-color: transparent;
+  color: var(--text-color);
+}
+
+button.btn.ac_btn:hover {
+    color: var(--secondary-color);
+}
+
+.loading-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 10px;
+    z-index: 999999999;
+    background: var(--text-color);
+    transform: translateX(100%);
+    animation: shift-rightwards 1s ease-in-out infinite;
+    animation-delay: .3s;
+}
+
+@keyframes shift-rightwards {
+    0% {
+        transform: translateX(-100%);
+    }
+    40% {
+        transform: translateX(0%);
+    }
+    60% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
